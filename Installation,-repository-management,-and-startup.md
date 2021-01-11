@@ -1,7 +1,0 @@
-# Installation
-
-
-# Repository management
-
-
-# Startup
