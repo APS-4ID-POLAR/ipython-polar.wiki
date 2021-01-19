@@ -107,6 +107,7 @@ Both scalerD and scalerB are setup the same way. The monitor (time or one of the
 
 | Device        | Component | Sub-Component | Description |
 | :-----------: | :-------: | :-----------: | :---------- |
+| scalerd and scalerb | - | - | - |
 | - | channels.chan01, .chan02, ... | - | - |
 | - | - | chname | Channel name |
 | - | - | s | Counts |
@@ -123,6 +124,18 @@ Both scalerD and scalerB are setup the same way. The monitor (time or one of the
 | - | GetCountTimePlan() | - | Function that reads the count time, this is used by qxscan |
 
 ### Filters
+Filters have the same components.
+| Device        | Component | Description |
+| :-----------: | :-------: | :---------- |
+| filter_pre8c and filter_tth | slot1_name | - | - |
+| - | slot2_name | - | - |
+| - | slot3_name | - | - |
+| - | slot4_name | - | - |
+| - | slot2_name | - | - |
+| - | slot1_position | - | - |
+| - | slot2_position | - | - |
+| - | slot3_position | - | - |
+| - | slot4_position | - | - |
 
 ### Diffractometer
 
