@@ -35,10 +35,41 @@
 |   -    |  tablex |  |
 |   -    |  tabley |  |
 
-
 ### Phase Retarders
 
+| Device        | Component | Sub-Component | Description |
+| :-----------: | :-------: | :-----------: | :---------- |
+|  pr1, pr2, or pr3  | - | - | PR1, PR2 and PR3 phase retarders.|
+|      -        | th | - | PR theta motor - connected to `.energy`, moving `.th` updates `.energy`.|
+|      -        | energy | - | Energy *pseudo* motor - connected to `.th`, changing `.energy` moves `.th` |
+|      -        | x | - | x motor |
+|      -        | y | - | y motor |
+|      -        | select_pr | - | EPICS PV that selects the phase plate used |
+|      -        | d_spacing | - | Interplanar distance. Automatically updated when `.select_pr` is changed |
+|      -        | offset_degrees | - | PR offset in degrees. This is only used when `.th` is used to switch polarization. |
+|      -        | pzt | - | device that holds to PR pzt parameters and signals |
+|      -        | - | localDC |  |
+|      -        | - | center |  |
+|      -        | - | offset_degrees | PR offset in degrees. This is only used when `.pzt.localDC` is used to switch polarization. This updates the `.offset_microns` value. |
+|      -        | - | offset_microns | PR offset in microns, value is tied to the `.offset_degrees` via the `.conversion_factor` |
+|      -        | - | conversion_factor | |
+|      -        | - | remote_setpoint | |
+|      -        | - | remote_readback | |
+|      -        | - | servoOn | |
+|      -        | - | servoOff | |
+|      -        | - | servoStatus | |
+|      -        | - | selectDC | |
+|      -        | - | selectAC | |
+|      -        | - | ACstatus | |
+
 ### Toroidal and Flat Mirrors
+
+| Device | Component | Description |
+| :----: | :-------: | :---------- |
+|  toroidal_mirror  | - | Toroidal mirror |
+| - | bender | |
+| - | bender | |
+| - | bender | |
 
 ### Slits
 
