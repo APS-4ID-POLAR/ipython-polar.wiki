@@ -139,10 +139,24 @@ Filters have the same components.
 
 ### Diffractometer
 
-### Detectors
+The `fourc` device is setup using [hklpy](https://blueskyproject.io/hklpy/). See this [lesson](https://github.com/BCDA-APS/use_bluesky/blob/main/lessons/lesson7.ipynb) to learn how to setup the UB matrix. Note that `.h`, `.k`, and `.l` are *pseudo* motors that are automatically updated by the real motors. They also behave as motors, if you move them it will move the real motors.
+
+| Device        | Component | Description |
+| :-----------: | :-------: | :---------- |
+| fourc | - | Four circle diffractometer |
+| - | h, k, l | Reciprocal space positions |
+| - | theta, chi, phi, tth | Real space angles |
+| - | ath, achi, atth | Analyzer angles |
+| - | x, y, z | Sample position (cryostat carrier) | 
+| - | tablex, tabley | Diffractometer table x and y motors |
+| - | energy_update_calc_flag | Flag that determines if the energy used in the HKL calculation will be updated by the `mono.energy` |
+| - | energy_offset | Offset between the `mono.energy` and energy to be used in calculation |
 
 ### Magnet
 
-### Lakeshoresa
+### Lakeshores
 
 ### Other motors
+
+### Other Detectors
+TO BE DONE.
