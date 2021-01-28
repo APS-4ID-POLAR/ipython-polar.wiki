@@ -10,6 +10,7 @@ This is intended for use at the APS 4-ID-D/POLAR Beamline only.
     * Useful Bluesky tips
     * Scans and counting time
     * Retrieve scan data in ipython
+    * Moving in reciprocal space - see this [lesson](https://github.com/BCDA-APS/use_bluesky/blob/main/lessons/lesson7.ipynb) by Pete Jemian.
 
 3. Cheat sheets
     * [Devices](https://github.com/APS-4ID-POLAR/ipython-polar/wiki/Cheat-Sheet---Devices)
