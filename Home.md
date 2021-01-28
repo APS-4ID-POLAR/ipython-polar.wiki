@@ -8,8 +8,7 @@ This is intended for use at the APS 4-ID-D/POLAR Beamline only.
 
 2. Usage examples
     * Useful Bluesky tips
-    * How to handle counting time
-    * Scans
+    * Scans and counting time
     * Retrieve scan data in ipython
 
 3. Cheat sheets
