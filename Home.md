@@ -8,8 +8,8 @@ This is intended for use at the APS 4-ID-D/POLAR Beamline only.
 
 2. Usage examples
     * Bluesky and ipython tips
-    * Detectors
-    * Counting time and scans
+    * [Detectors](https://github.com/APS-4ID-POLAR/ipython-polar/wiki/Usage-examples:-Detectors)
+    * [Counting time and scans](https://github.com/APS-4ID-POLAR/ipython-polar/wiki/Usage-examples:-Counting-time-and-scans)
     * Retrieve scan data in ipython
     * Moving in reciprocal space - see this [lesson](https://github.com/BCDA-APS/use_bluesky/blob/main/lessons/lesson7.ipynb) by Pete Jemian.
 
