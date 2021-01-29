@@ -1,5 +1,5 @@
 ## Counting time in Bluesky
-In Bluesky, the counting time is a property of the detector, so its default plans (plan = scan) don't even have a *time* option. Our **local plans** do have a `monitor` option which allows for inputing the time in the scan. Regardless, our detectors counting time can be changed as follows:
+In Bluesky, the counting time is a property of the detector, so its default plans (plan = scan) don't even have a *time* option. Our **local plans** do have a `monitor` option which allows for inputing the time in the scan. See the [detectors page](https://github.com/APS-4ID-POLAR/ipython-polar/wiki/Usage-examples:-Detectors) for details on how to change their counting times.
 
 ## Bluesky pre-assembled plans
 Bluesky has a nice set of pre-assembled [plans](https://blueskyproject.io/bluesky/plans.html), which are loaded during startup, and are placed under `bp` [for instance, the `rel_scan` plan can be called as `bp.rel_scan(...)`]. The doctoring of each plan has information on the required and optional parameters (to access it you can add a question mark to the function, for instance `bp.rel_scan?`), but most will be called as (using `rel_scan` as an example):
