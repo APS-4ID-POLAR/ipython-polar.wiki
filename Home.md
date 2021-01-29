@@ -11,7 +11,7 @@ If you are new to Bluesky, these are some useful resources:
 1. [Startup](https://github.com/APS-4ID-POLAR/ipython-polar/wiki/Startup)
 
 2. Usage examples
-    * Bluesky and ipython tips
+    * [Bluesky and ipython tips](https://github.com/APS-4ID-POLAR/ipython-polar/wiki/Usage-examples:-ipython-and-Bluesky-tips)
     * [Detectors](https://github.com/APS-4ID-POLAR/ipython-polar/wiki/Usage-examples:-Detectors)
     * [Counting time and scans](https://github.com/APS-4ID-POLAR/ipython-polar/wiki/Usage-examples:-Counting-time-and-scans)
     * Retrieve scan data in ipython
