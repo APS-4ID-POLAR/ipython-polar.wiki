@@ -63,7 +63,7 @@ Type:      function
 
 Bluesky has some helpful default functions:
 
-### `.summary()`
+#### `.summary()`
 Available for all devices, display a summary of the device component:
 ```python
 In [1]: xbpm.summary()
@@ -114,3 +114,30 @@ x.motor_egu          EpicsSignal         ('XBPM_x_motor_egu')
 unused attrs
 ------------
 ```
+
+#### `wa`
+Similar to the SPEC `wa`, but shows all devices (not only motors). It also allows for printing only certain `labels`, for example:
+```python
+In [1]: wa lakeshore
+lakeshore
+  Positioner                     Value       Low Limit   High Limit  Offset     
+  lakeshore 336_loop1            300.395     0.0         0.0         AttributeError
+  lakeshore 336_loop2            0.0         0.0         0.0         AttributeError
+  lakeshore340ht_control         0.0         0.0         0.0         AttributeError
+  lakeshore340ht_sample          0.0         0.0         0.0         AttributeError
+  lakeshore340lt_control         0.0         0.0         0.0         AttributeError
+  lakeshore340lt_sample          0.0         0.0         0.0         AttributeError
+
+  Local variable name                    Ophyd name (to be recorded as metadata)
+  lakeshore_336                          lakeshore 336                         
+  lakeshore_340ht                        lakeshore340ht                        
+  lakeshore_340lt                        lakeshore340lt
+
+In [2]: wa detectors
+detectors
+  Local variable name                    Ophyd name (to be recorded as metadata)
+  apd_parameters                         apd                                   
+  scalerb                                scalerb                               
+  scalerd                                scalerd                               
+```
+
