@@ -3,6 +3,7 @@ Welcome to the POLAR Bluesky wiki!
 This is intended for use at the APS 4-ID-D/POLAR Beamline only.
 
 If you are new to Bluesky, these are some useful resources:
+- [First steps](https://github.com/BCDA-APS/use_bluesky/blob/main/first_steps_guide.md)
 - [Tutorial](https://blueskyproject.io/bluesky/tutorial.html)
 - [Lessons](https://github.com/BCDA-APS/use_bluesky/blob/main/lessons/README.md)
 
