@@ -14,7 +14,7 @@
 |   -    |  global_feedback_h |  |
 |   -    |  global_feedback_v |  |
 |   -    |  operator_messages |  |
-| undulator | - | 4-ID-D undulator. All energies in keV. |
+| undulator.downstream | - | 4-ID-D undulator. All energies in keV. |
 | - | energy | |
 | - | deadband | |
 | - | backlash | |
