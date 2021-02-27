@@ -22,11 +22,12 @@ False
 ### polartools
 The [polartools](https://polartools.readthedocs.io/en/latest/) package is aimed at helping data loading and analysis. Some particularly helpful functions to search and load data in python (see links for more details):
 
-`polartools.load_data.run_v2_query` ([link](https://polartools.readthedocs.io/en/latest/API.html#polartools.load_data.run_v2_query)) \
-`polartools.load_data.load_table` ([link](https://polartools.readthedocs.io/en/latest/API.html#polartools.load_data.load_table))\
-`polartools.load_data.load_scan` ([link](https://polartools.readthedocs.io/en/latest/API.html#polartools.load_data.load_scan)) \
-`polartools.load_data.load_xanes` ([link](https://polartools.readthedocs.io/en/latest/API.html#polartools.load_data.load_xanes)) \
-`polartools.load_data.load_xmcd` ([link](https://polartools.readthedocs.io/en/latest/API.html#polartools.load_data.load_xmcd))
+`polartools.load_data.db_query` ([link](https://polartools.readthedocs.io/en/latest/API/_load_data.html#polartools.load_data.db_query)) \
+`polartools.load_data.load_table` ([link](https://polartools.readthedocs.io/en/latest/API/_load_data.html#polartools.load_data.load_table))\
+`polartools.absorption.load_multi_xas` ([link](https://polartools.readthedocs.io/en/latest/API/_absorption.html#polartools.absorption.load_multi_xas)) \
+`polartools.absorption.load_multi_dichro` ([link](https://polartools.readthedocs.io/en/latest/API/_absorption.html#polartools.absorption.load_multi_dichro)) \
+`polartools.absorption.load_multi_lockin` ([link](https://polartools.readthedocs.io/en/latest/API/_absorption.html#polartools.absorption.load_multi_lockin)) \
+`polartools.absorption.normalize_absorption` ([link](https://polartools.readthedocs.io/en/latest/API/_absorption.html#polartools.absorption.normalize_absorption))
 
 Example:
 ```
@@ -50,16 +51,4 @@ time                                                                   ...
 1.611796e+09                7.000151                              0.0  ...           0.5                     11.85285
 
 [10 rows x 56 columns]
-
-In [5]: x, y = load_scan(db, 1167, 'undulator_downstream_energy', ['vortex_total_corrected'])
-
-In [6]: x
-Out[6]: 
-array([11.85284996, 11.85284996, 11.85284996, 11.85284996, 11.85284996,
-       11.85284996, 11.85284996, 11.85284996, 11.85284996, 11.85284996])
-
-In [7]: y
-Out[7]: 
-array([6.00012423, 6.00010655, 2.00004298, 4.0000826 , 5.00010363,
-       4.0000828 , 7.00014753, 3.00006533, 8.00016663, 7.00015103])
 ```
