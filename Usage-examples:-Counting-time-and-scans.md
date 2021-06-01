@@ -2,7 +2,7 @@
 In Bluesky, the counting time is a property of the detector, so its default plans (plan = scan) don't even have a *time* option. Our **local plans** do have a `time` option which allows for inputing the time in the scan. See the [detectors page](https://github.com/APS-4ID-POLAR/ipython-polar/wiki/Usage-examples:-Detectors) for details on how to change their counting times.
 
 ## Local plans
-We have setup four plans [`lup`, `ascan`, and `qxscan`] that are meant to be similar to SPEC, and that are designed to handle options to do dichroic scans, stage and unstage the 6T magnet, and change counting times. **These functions still needs improvements**. All of them have the `dichro` and `lockin` boolean flags that manage dichroic scans. **But to run those scans you first need to setup the phase retarders typing `pr_setup.config()` and following the prompts.** Note that all positioners can be scanned using `lup` or `ascan`, this includes not only motors, but temperature, energy or magnetic field. The `qxscan` is the only type of scan that is only for the beamline energy.
+We have setup four plans [`lup`, `ascan`, and `qxscan`] that are meant to be similar to SPEC, and that are designed to handle options to do dichroic scans, stage and unstage the 6T magnet, and change counting times. **These functions still needs improvements**. All of them have the `dichro` and `lockin` boolean flags that manage dichroic scans. **But to run those scans you first need to setup the phase retarders typing `pr_setup()` and following the prompts.** Note that all positioners can be scanned using `lup` or `ascan`, this includes not only motors, but temperature, energy or magnetic field. The `qxscan` is the only type of scan that is only for the beamline energy.
 
 The following will use the `fourc.x` motor as an example of positioner.
 
@@ -43,7 +43,7 @@ qxscan_setup.load_params_json('Params_for_second_scan.json') # loads parameters 
 # runs qxscan with new parameters from 'Params_for_second_scan.json'
 RE(qxscan(detectors, edge_energy))
 ```
-`qxscan_setup.setup()` will create a list of relative energy positions. `edge_energy` is the reference energy (normally the absorption edge).
+`qxscan_setup()` will create a list of relative energy positions. `edge_energy` is the reference energy (normally the absorption edge).
 
 ## Bluesky pre-assembled plans
 Bluesky has a nice set of pre-assembled [plans](https://blueskyproject.io/bluesky/plans.html), which are loaded during startup, and are placed under `bp` [for instance, the `rel_scan` plan can be called as `bp.rel_scan(...)`]. The doctoring of each plan has information on the required and optional parameters (to access it you can add a question mark to the function, for instance `bp.rel_scan?`), but most will be called as (using `rel_scan` as an example):
