@@ -17,7 +17,7 @@ If you are new to Bluesky, these are some useful resources:
     * [Counting time and scans](https://github.com/APS-4ID-POLAR/ipython-polar/wiki/Usage-examples:-Counting-time-and-scans)
     * [Loading and processing scans](https://github.com/APS-4ID-POLAR/ipython-polar/wiki/Usage-examples:-Visualizing-scans)
     * [Dichro plotter](https://github.com/APS-4ID-POLAR/ipython-polar/wiki/Usage-examples:-dichro-plotter)
-    * Moving in reciprocal space - see this [lesson](https://github.com/BCDA-APS/use_bluesky/blob/main/lessons/lesson7.ipynb) by Pete Jemian.
+    * Moving in reciprocal space - see this [example](https://github.com/bluesky/hklpy/blob/main/examples/geo_e4cv.ipynb) from `hklpy`.
 
 3. Cheat sheets
     * [Devices](https://github.com/APS-4ID-POLAR/ipython-polar/wiki/Cheat-Sheet:-Devices)
