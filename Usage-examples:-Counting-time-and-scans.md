@@ -23,6 +23,18 @@ counters(vortex)
 counters([vortex, 'Ion Ch 5'])
 ```
 
+Every device can be used as a detector during a scan. The `counters` class handles it through `counters.extra_devices`:
+
+```python
+# Collect lakeshore 340 sample temperature at every point:
+counters.extra_devices = lakeshore340.sample
+# For multiple devices are entered:
+counters.extra_devices = [lakeshore340.sample, kepko.current]
+# or:
+counters.extra_devices = lakeshore340.sample
+counters.extra_devices += [kepko.current]
+```
+
 ## Local plans
 We have setup four plans [`lup`, `ascan`, and `qxscan`] that are meant to be similar to SPEC, and that are designed to handle options to do dichroic scans, stage and unstage the 6T magnet, and change counting times. **These functions still needs improvements**. All of them have the `dichro` and `lockin` boolean flags that manage dichroic scans. **But to run those scans you first need to setup the phase retarders typing `pr_setup()` and following the prompts.** Note that all positioners can be scanned using `lup` or `ascan`, this includes not only motors, but temperature, energy or magnetic field. The `qxscan` is the only type of scan that is only for the beamline energy.
 
